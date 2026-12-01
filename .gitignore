@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets & local state — NEVER commit
+threads_news.db
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Scraped data (large, regenerated on demand)
+data/
+!data/.gitkeep
+
+# Logs / editor / OS
+*.log
+.DS_Store
+.idea/
+.vscode/
